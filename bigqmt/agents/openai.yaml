@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "BigQMT"
+  short_description: "QMT策略API与工程规范（GBK）"
+  default_prompt: "使用BigQMT规范编写QMT策略代码，确保API合规、风控完整、日志可追溯。"
